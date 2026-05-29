@@ -29,7 +29,7 @@ interface UserData {
   name: string | null;
   image: string | null;
   createdAt: Date | string;
-  updatedAt: Date | string;
+  updatedAt?: Date | string;
 }
 
 interface UserButtonProps {
